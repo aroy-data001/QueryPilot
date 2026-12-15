@@ -12,6 +12,7 @@ dependencies = [
     "groq",
     "sqlglot",
     "pydantic-settings",
+    "pyodbc>=5.5.0",
 ]
 
 [dependency-groups]
